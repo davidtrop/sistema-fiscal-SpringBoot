@@ -20,6 +20,7 @@ import org.springframework.web.client.RestTemplate;
 
 @Service
 public class EmissaoNfConsumer {
+
     private static final Logger log = LoggerFactory.getLogger(EmissaoNfConsumer.class);
 
     private final FaturaRepository faturaRepository;
@@ -42,13 +43,14 @@ public class EmissaoNfConsumer {
     }
 
     @RetryableTopic(
-            attempts = "4", // 1 tentativa original + 3 retentativas
-            backoff = @Backoff(delay = 1000, multiplier = 2.0), // 1s, 2s, 4s
-            include = {HttpServerErrorException.class}, // Tenta novamente apenas para erros 5xx
+            attempts = "4",
+            backoff = @Backoff(delay = 1000, multiplier = 2.0),
+            include = {HttpServerErrorException.class},
             topicSuffixingStrategy = TopicSuffixingStrategy.SUFFIX_WITH_INDEX_VALUE
     )
     @KafkaListener(topics = "${app.kafka.topics.faturas-para-emissao}")
     public void consumir(String idFaturaCliente, @Header(KafkaHeaders.RECEIVED_TOPIC) String topic) {
+
         log.info("Recebida fatura {} do tópico {} para emissão de NF.", idFaturaCliente, topic);
 
         Fatura fatura = faturaRepository.findByIdFaturaCliente(idFaturaCliente)
@@ -58,12 +60,10 @@ public class EmissaoNfConsumer {
         faturaRepository.save(fatura);
 
         try {
-            // Simula chamada a uma API externa
-            // Para testar o retry, esta API deve retornar um erro 5xx
             log.info("Chamando API externa para emissão da NF da fatura {}", idFaturaCliente);
-            // restTemplate.postForEntity(apiUrl, fatura, String.class);
-            // Simulando falha para teste
-            if (System.currentTimeMillis() % 2 == 0) { // Simula falha 50% das vezes
+
+            if (System.currentTimeMillis() % 2 == 0) {
+                // Simula falha 50% das vezes
                 throw new HttpServerErrorException(org.springframework.http.HttpStatus.SERVICE_UNAVAILABLE);
             }
 
@@ -74,7 +74,7 @@ public class EmissaoNfConsumer {
 
         } catch (Exception e) {
             log.error("Erro ao tentar emitir NF para fatura {}: {}", idFaturaCliente, e.getMessage());
-            throw e; // Re-lança a exceção para o Spring Kafka acionar o retry
+            throw e;
         }
     }
 

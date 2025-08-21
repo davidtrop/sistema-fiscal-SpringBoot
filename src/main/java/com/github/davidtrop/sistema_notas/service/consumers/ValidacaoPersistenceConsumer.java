@@ -19,9 +19,11 @@ public class ValidacaoPersistenceConsumer {
     private final KafkaTemplate<String, String> kafkaTemplate;
     private final String topicoParaEmissao;
 
-    public ValidacaoPersistenceConsumer(FaturaRepository faturaRepository,
-                                        KafkaTemplate<String, String> kafkaTemplate,
-                                        @Value("${app.kafka.topics.faturas-para-emissao}") String topicoParaEmissao) {
+    public ValidacaoPersistenceConsumer(
+            FaturaRepository faturaRepository,
+            KafkaTemplate<String, String> kafkaTemplate,
+            @Value("${app.kafka.topics.faturas-para-emissao}") String topicoParaEmissao
+    ) {
         this.faturaRepository = faturaRepository;
         this.kafkaTemplate = kafkaTemplate;
         this.topicoParaEmissao = topicoParaEmissao;
@@ -31,7 +33,7 @@ public class ValidacaoPersistenceConsumer {
     public void consumir(FaturaDTO dto) {
         log.info("Recebida fatura para validação e persistência: {}", dto.getIdFaturaCliente());
 
-        // Simula validação de CNPJ
+        // Simulando validação de CNPJ
         boolean isCnpjValido = dto.getCnpjCliente() != null && !dto.getCnpjCliente().endsWith("0000");
 
         Fatura fatura = new Fatura();

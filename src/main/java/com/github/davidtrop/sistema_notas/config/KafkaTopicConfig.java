@@ -20,16 +20,25 @@ public class KafkaTopicConfig {
 
     @Bean
     public NewTopic faturasRecebidas() {
-        return TopicBuilder.name(faturasRecebidasTopic).partitions(3).replicas(1).build();
+        return TopicBuilder.name(faturasRecebidasTopic)
+                .partitions(3)
+                .replicas(1)
+                .build();
     }
 
     @Bean
     public NewTopic faturasParaEmissao() {
-        return TopicBuilder.name(faturasParaEmissaoTopic).partitions(3).replicas(1).build();
+        return TopicBuilder.name(faturasParaEmissaoTopic)
+                .partitions(3)
+                .replicas(1)
+                .build();
     }
 
     @Bean
     public NewTopic faturasParaNotificacao() {
-        return TopicBuilder.name(faturasParaNotificacaoTopic).partitions(3).replicas(1).build();
+        return TopicBuilder.name(faturasParaNotificacaoTopic)
+                .partitions(3)
+                .replicas(1)
+                .build();
     }
 }

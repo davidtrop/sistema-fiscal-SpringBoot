@@ -5,9 +5,10 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.retry.annotation.EnableRetry;
 
 @SpringBootApplication
-@EnableRetry // Habilita o suporte a retentativas do Spring
+@EnableRetry
 public class SistemaNotasApplication {
     public static void main(String[] args) {
+
         SpringApplication.run(SistemaNotasApplication.class, args);
     }
 }

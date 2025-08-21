@@ -16,8 +16,10 @@ public class FaturaService {
     private final KafkaTemplate<String, FaturaDTO> kafkaTemplate;
     private final String topicoFaturasRecebidas;
 
-    public FaturaService(KafkaTemplate<String, FaturaDTO> kafkaTemplate,
-                         @Value("${app.kafka.topics.faturas-recebidas}") String topicoFaturasRecebidas) {
+    public FaturaService(
+            KafkaTemplate<String, FaturaDTO> kafkaTemplate,
+            @Value("${app.kafka.topics.faturas-recebidas}") String topicoFaturasRecebidas
+    ) {
         this.kafkaTemplate = kafkaTemplate;
         this.topicoFaturasRecebidas = topicoFaturasRecebidas;
     }

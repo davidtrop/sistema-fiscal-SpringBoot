@@ -26,7 +26,7 @@ public class NotificacaoConsumer {
                 .orElseThrow(() -> new IllegalStateException("Fatura não encontrada para notificação: " + idFaturaCliente));
 
         try {
-            // SIMULAÇÃO: Aqui iria o código para enviar um e-mail, SMS ou push.
+            // Simulação
             log.info(">>> NOTIFICAÇÃO: E-mail enviado para cliente do CNPJ {} sobre a fatura {}.",
                     fatura.getCnpjCliente(), fatura.getIdFaturaCliente());
 
