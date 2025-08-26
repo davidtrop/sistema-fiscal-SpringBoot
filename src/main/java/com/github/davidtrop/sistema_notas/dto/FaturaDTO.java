@@ -10,7 +10,7 @@ public class FaturaDTO {
     private String idFaturaCliente;
 
     @NotBlank(message = "O CNPJ é obrigatório")
-    @Pattern(regexp = "(^\\d{14}$)", message = "CNPJ inválido")
+    @Pattern(regexp = "^(?!^(\\d)\\1{13}$)\\d{2}\\.\\d{3}\\.\\d{3}/\\d{4}-\\d{2}$", message = "CNPJ inválido")
     private String cnpjCliente;
 
     @NotNull(message = "O valor total é obrigatório")

@@ -1,188 +1,22 @@
 [
-  {
-    "idFaturaCliente": "FAT-20250821-101",
-    "cnpjCliente": "33819284000155",
-    "valorTotal": 4821.55,
-    "descricao": "Desenvolvimento de API"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-102",
-    "cnpjCliente": "99281746000133",
-    "valorTotal": 789.9,
-    "descricao": "Assinatura de Cloud Services"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-103",
-    "cnpjCliente": "12387654000198",
-    "valorTotal": 2500.0,
-    "descricao": "Suporte Técnico Premium"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-104",
-    "cnpjCliente": "54321098000176",
-    "valorTotal": 150.75,
-    "descricao": "Manutenção de Servidor"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-105",
-    "cnpjCliente": "87654321000154",
-    "valorTotal": 3200.0,
-    "descricao": "Licença de Software Anual"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-106",
-    "cnpjCliente": "21098765000132",
-    "valorTotal": 999.99,
-    "descricao": "Serviços de Consultoria de TI"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-107",
-    "cnpjCliente": "65432109000110",
-    "valorTotal": 450.0,
-    "descricao": "Desenvolvimento de API"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-108",
-    "cnpjCliente": "43210987000198",
-    "valorTotal": 1800.5,
-    "descricao": "Assinatura de Cloud Services"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-109",
-    "cnpjCliente": "87651234000176",
-    "valorTotal": 320.8,
-    "descricao": "Suporte Técnico Premium"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-110",
-    "cnpjCliente": "98123456000154",
-    "valorTotal": 2750.0,
-    "descricao": "Manutenção de Servidor"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-111",
-    "cnpjCliente": "11122233000144",
-    "valorTotal": 499.0,
-    "descricao": "Licença de Software Anual"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-112",
-    "cnpjCliente": "44455566000177",
-    "valorTotal": 1250.25,
-    "descricao": "Serviços de Consultoria de TI"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-113",
-    "cnpjCliente": "77788899000199",
-    "valorTotal": 888.88,
-    "descricao": "Desenvolvimento de API"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-114",
-    "cnpjCliente": "10010010000110",
-    "valorTotal": 600.0,
-    "descricao": "Assinatura de Cloud Services"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-115",
-    "cnpjCliente": "20020020000120",
-    "valorTotal": 4200.0,
-    "descricao": "Suporte Técnico Premium"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-116",
-    "cnpjCliente": "30030030000130",
-    "valorTotal": 75.0,
-    "descricao": "Manutenção de Servidor"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-117",
-    "cnpjCliente": "40040040000140",
-    "valorTotal": 310.5,
-    "descricao": "Licença de Software Anual"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-118",
-    "cnpjCliente": "50050050000150",
-    "valorTotal": 1990.9,
-    "descricao": "Serviços de Consultoria de TI"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-119",
-    "cnpjCliente": "60060060000160",
-    "valorTotal": 2100.0,
-    "descricao": "Desenvolvimento de API"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-120",
-    "cnpjCliente": "70070070000170",
-    "valorTotal": 543.21,
-    "descricao": "Assinatura de Cloud Services"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-121",
-    "cnpjCliente": "80080080000180",
-    "valorTotal": 123.45,
-    "descricao": "Suporte Técnico Premium"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-122",
-    "cnpjCliente": "90090090000190",
-    "valorTotal": 4321.98,
-    "descricao": "Manutenção de Servidor"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-123",
-    "cnpjCliente": "19919919000119",
-    "valorTotal": 188.0,
-    "descricao": "Licença de Software Anual"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-124",
-    "cnpjCliente": "28828828000128",
-    "valorTotal": 777.0,
-    "descricao": "Serviços de Consultoria de TI"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-125",
-    "cnpjCliente": "37737737000137",
-    "valorTotal": 299.9,
-    "descricao": "Desenvolvimento de API"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-126",
-    "cnpjCliente": "46646646000146",
-    "valorTotal": 1450.0,
-    "descricao": "Assinatura de Cloud Services"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-127",
-    "cnpjCliente": "55566677000155",
-    "valorTotal": 333.33,
-    "descricao": "Suporte Técnico Premium"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-128",
-    "cnpjCliente": "64464464000164",
-    "valorTotal": 1280.8,
-    "descricao": "Manutenção de Servidor"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-129",
-    "cnpjCliente": "73373373000173",
-    "valorTotal": 950.0,
-    "descricao": "Licença de Software Anual"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-130",
-    "cnpjCliente": "82282282000182",
-    "valorTotal": 4890.12,
-    "descricao": "Serviços de Consultoria de TI"
-  },
-  {
-    "idFaturaCliente": "FAT-20250821-131",
-    "cnpjCliente": "91191191000191",
-    "valorTotal": 129.9,
-    "descricao": "Desenvolvimento de API"
-  }
+  { "idFaturaCliente": "FAT-20250821-101", "cnpjCliente": "33.819.284/0001-05", "valorTotal": 4821.55, "descricao": "Desenvolvimento de API" },
+  { "idFaturaCliente": "FAT-20250821-102", "cnpjCliente": "99.281.746/0001-34", "valorTotal": 789.9, "descricao": "Assinatura de Cloud Services" },
+  { "idFaturaCliente": "FAT-20250821-103", "cnpjCliente": "12.387.654/0001-03", "valorTotal": 2500.0, "descricao": "Suporte Técnico Premium" },
+  { "idFaturaCliente": "FAT-20250821-104", "cnpjCliente": "54.321.098/0001-10", "valorTotal": 150.75, "descricao": "Manutenção de Servidor" },
+  { "idFaturaCliente": "FAT-20250821-105", "cnpjCliente": "87.654.321/0001-00", "valorTotal": 3200.0, "descricao": "Licença de Software Anual" },
+  { "idFaturaCliente": "FAT-20250821-106", "cnpjCliente": "21.098.765/0001-65", "valorTotal": 999.99, "descricao": "Serviços de Consultoria de TI" },
+  { "idFaturaCliente": "FAT-20250821-107", "cnpjCliente": "65.432.109/0001-80", "valorTotal": 450.0, "descricao": "Desenvolvimento de API" },
+  { "idFaturaCliente": "FAT-20250821-108", "cnpjCliente": "43.210.987/0001-40", "valorTotal": 1800.5, "descricao": "Assinatura de Cloud Services" },
+  { "idFaturaCliente": "FAT-20250821-109", "cnpjCliente": "87.651.234/0001-03", "valorTotal": 320.8, "descricao": "Suporte Técnico Premium" },
+  { "idFaturaCliente": "FAT-20250821-110", "cnpjCliente": "98.123.456/0001-04", "valorTotal": 2750.0, "descricao": "Manutenção de Servidor" },
+  { "idFaturaCliente": "FAT-20250821-111", "cnpjCliente": "11.122.233/0001-08", "valorTotal": 499.0, "descricao": "Licença de Software Anual" },
+  { "idFaturaCliente": "FAT-20250821-112", "cnpjCliente": "44.455.566/0001-05", "valorTotal": 1250.25, "descricao": "Serviços de Consultoria de TI" },
+  { "idFaturaCliente": "FAT-20250821-113", "cnpjCliente": "77.788.899/0001-66", "valorTotal": 888.88, "descricao": "Desenvolvimento de API" },
+  { "idFaturaCliente": "FAT-20250821-114", "cnpjCliente": "10.010.010/0001-04", "valorTotal": 600.0, "descricao": "Assinatura de Cloud Services" },
+  { "idFaturaCliente": "FAT-20250821-115", "cnpjCliente": "20.020.020/0001-06", "valorTotal": 4200.0, "descricao": "Suporte Técnico Premium" },
+  { "idFaturaCliente": "FAT-20250821-116", "cnpjCliente": "30.030.030/0001-59", "valorTotal": 75.0, "descricao": "Manutenção de Servidor" },
+  { "idFaturaCliente": "FAT-20250821-117", "cnpjCliente": "40.040.040/0001-33", "valorTotal": 310.5, "descricao": "Licença de Software Anual" },
+  { "idFaturaCliente": "FAT-20250821-118", "cnpjCliente": "50.050.050/0001-07", "valorTotal": 1990.9, "descricao": "Serviços de Consultoria de TI" },
+  { "idFaturaCliente": "FAT-20250821-119", "cnpjCliente": "60.060.060/0001-90", "valorTotal": 2100.0, "descricao": "Desenvolvimento de API" },
+  { "idFaturaCliente": "FAT-20250821-120", "cnpjCliente": "70.070.070/0001-64", "valorTotal": 543.21, "descricao": "Assinatura de Cloud Services" }
 ]
